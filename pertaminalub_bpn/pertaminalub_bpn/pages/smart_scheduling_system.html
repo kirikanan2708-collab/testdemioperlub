@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Scheduling System - PertaminaLub BPN | Intelligent Capacity Management</title>
+    <meta name="description" content="Transform pickup processes with PertaminaLub BPN's intelligent scheduling system. Visual calendar interface, automated conflict resolution, and real-time capacity management for optimal efficiency." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fpertaminal5940back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="bg-white shadow-custom-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="h-10 w-auto" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="0" y="15" width="40" height="30" rx="4" fill="#003366"/>
+                        <rect x="8" y="23" width="24" height="14" rx="2" fill="#FF6B35"/>
+                        <text x="50" y="25" font-family="Inter" font-weight="700" font-size="18" fill="#003366">PertaminaLub</text>
+                        <text x="50" y="42" font-family="Inter" font-weight="500" font-size="12" fill="#0066CC">BPN</text>
+                    </svg>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="homepage_industrial_distribution_platform.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Beranda</a>
+                        <a href="platform_overview_multi_portal_ecosystem.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Platform</a>
+                        <a href="products_solutions_lubricant_catalog.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Produk</a>
+                        <a href="smart_scheduling_system.html" class="text-primary font-semibold px-3 py-2 rounded-md text-sm">Penjadwalan</a>
+                        <a href="order_tracking_management.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Pelacakan</a>
+                        <a href="qr_code_mobile_operations.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Mobile</a>
+                    </div>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <button class="btn-primary">
+                        Jadwalkan Pickup
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-secondary-900 via-secondary-800 to-primary-800 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?q=80&w=2939&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Smart scheduling interface" class="w-full h-full object-cover opacity-10" loading="lazy" onerror="this.src='https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+        </div>
+
+        <!-- Geometric Overlay -->
+        <div class="absolute inset-0">
+            <svg class="absolute bottom-0 left-0 w-full h-64 opacity-20" viewBox="0 0 1200 300" fill="none">
+                <path d="M0 300L1200 300L1200 100C1000 50 800 80 600 120C400 160 200 140 0 180Z" fill="url(#heroPattern)"/>
+                <defs>
+                    <linearGradient id="heroPattern" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:0.3"/>
+                        <stop offset="50%" style="stop-color:#0066CC;stop-opacity:0.2"/>
+                        <stop offset="100%" style="stop-color:#003366;stop-opacity:0.1"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Hero Content -->
+                <div class="text-white">
+                    <div class="inline-flex items-center bg-accent/20 text-accent-200 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                        Sistem Penjadwalan Cerdas
+                    </div>
+                    
+                    <h1 class="text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                        <span class="text-white">Orchestrated</span>
+                        <br />
+                        <span class="text-gradient bg-gradient-to-r from-accent to-accent-300 bg-clip-text text-transparent">Efficiency</span>
+                    </h1>
+                    
+                    <p class="text-xl lg:text-2xl text-secondary-100 mb-8 leading-relaxed">
+                        Transformasi proses pickup chaotic menjadi efisiensi terorkestra dengan manajemen kapasitas 
+                        cerdas dan resolusi konflik otomatis.
+                    </p>
+                    
+                    <!-- Key Features -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center text-secondary-100">
+                            <svg class="w-5 h-5 text-success mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Kalender Visual 30 Hari
+                        </div>
+                        <div class="flex items-center text-secondary-100">
+                            <svg class="w-5 h-5 text-success mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Resolusi Konflik Otomatis
+                        </div>
+                        <div class="flex items-center text-secondary-100">
+                            <svg class="w-5 h-5 text-success mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Dynamic Pricing Incentives
+                        </div>
+                        <div class="flex items-center text-secondary-100">
+                            <svg class="w-5 h-5 text-success mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Priority Booking System
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="btn-primary text-lg px-8 py-4">
+                            <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                            </svg>
+                            Jadwalkan Sekarang
+                        </button>
+                        <button class="btn-outline border-white text-white hover:bg-white hover:text-primary text-lg px-8 py-4">
+                            <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Demo Interaktif
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hero Visual - Calendar Preview -->
+                <div class="relative">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <!-- Calendar Header -->
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="text-white">
+                                <h3 class="text-lg font-semibold">September 2025</h3>
+                                <p class="text-sm text-secondary-200">Pilih slot pickup optimal</p>
+                            </div>
+                            <div class="flex space-x-2">
+                                <button class="w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center text-white hover:bg-white/30 transition-colors">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                                    </svg>
+                                </button>
+                                <button class="w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center text-white hover:bg-white/30 transition-colors">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Calendar Grid -->
+                        <div class="grid grid-cols-7 gap-2 mb-4">
+                            <!-- Day Headers -->
+                            <div class="text-center text-xs font-semibold text-secondary-200 p-2">Min</div>
+                            <div class="text-center text-xs font-semibold text-secondary-200 p-2">Sen</div>
+                            <div class="text-center text-xs font-semibold text-secondary-200 p-2">Sel</div>
+                            <div class="text-center text-xs font-semibold text-secondary-200 p-2">Rab</div>
+                            <div class="text-center text-xs font-semibold text-secondary-200 p-2">Kam</div>
+                            <div class="text-center text-xs font-semibold text-secondary-200 p-2">Jum</div>
+                            <div class="text-center text-xs font-semibold text-secondary-200 p-2">Sab</div>
+                            
+                            <!-- Calendar Days -->
+                            <div class="text-center p-2 text-white/50 text-sm">1</div>
+                            <div class="text-center p-2 text-white/50 text-sm">2</div>
+                            <div class="text-center p-2 text-white/50 text-sm">3</div>
+                            <div class="text-center p-2 text-white/50 text-sm">4</div>
+                            <div class="text-center p-2 text-white/50 text-sm">5</div>
+                            <div class="text-center p-2 text-white/50 text-sm">6</div>
+                            <div class="text-center p-2 text-white/50 text-sm">7</div>
+                            
+                            <div class="text-center p-2 text-white/50 text-sm">8</div>
+                            <div class="text-center p-2 text-white/50 text-sm">9</div>
+                            <div class="text-center p-2 text-white/50 text-sm">10</div>
+                            <div class="text-center p-2 text-white/50 text-sm">11</div>
+                            <div class="text-center p-2 text-white/50 text-sm">12</div>
+                            <div class="text-center p-2 text-white/50 text-sm">13</div>
+                            <div class="bg-accent rounded-lg text-center p-2 text-white text-sm font-semibold cursor-pointer hover:bg-accent-600 transition-colors">14</div>
+                            
+                            <div class="bg-success/80 rounded-lg text-center p-2 text-white text-sm cursor-pointer hover:bg-success transition-colors">15</div>
+                            <div class="bg-warning/80 rounded-lg text-center p-2 text-white text-sm cursor-pointer hover:bg-warning transition-colors">16</div>
+                            <div class="bg-error/80 rounded-lg text-center p-2 text-white text-sm cursor-pointer">17</div>
+                            <div class="bg-success/80 rounded-lg text-center p-2 text-white text-sm cursor-pointer hover:bg-success transition-colors">18</div>
+                            <div class="bg-success/80 rounded-lg text-center p-2 text-white text-sm cursor-pointer hover:bg-success transition-colors">19</div>
+                            <div class="text-center p-2 text-white/50 text-sm">20</div>
+                            <div class="text-center p-2 text-white/50 text-sm">21</div>
+                        </div>
+
+                        <!-- Capacity Legend -->
+                        <div class="flex items-center justify-between text-xs">
+                            <div class="flex items-center space-x-4">
+                                <div class="flex items-center">
+                                    <div class="w-3 h-3 bg-success rounded mr-2"></div>
+                                    <span class="text-white">Optimal</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-3 h-3 bg-warning rounded mr-2"></div>
+                                    <span class="text-white">Moderate</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-3 h-3 bg-error rounded mr-2"></div>
+                                    <span class="text-white">Peak</span>
+                                </div>
+                            </div>
+                            <div class="text-accent font-semibold">Hari ini: 14 Sep</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scheduling Interface Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">
+                    Interface Penjadwalan Cerdas
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Sistem kalender visual dengan indikator kapasitas berwarna dan manajemen konflik otomatis 
+                    untuk efisiensi maksimal
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Main Calendar Interface -->
+                <div class="lg:col-span-2">
+                    <div class="card">
+                        <!-- Calendar Controls -->
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-primary">September 2025</h3>
+                                <p class="text-text-secondary">Pilih waktu pickup yang optimal</p>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <!-- View Toggle -->
+                                <div class="flex bg-background rounded-lg p-1">
+                                    <button class="px-3 py-2 text-sm font-medium bg-primary text-white rounded-md">Bulan</button>
+                                    <button class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-primary">Minggu</button>
+                                    <button class="px-3 py-2 text-sm font-medium text-text-secondary hover:text-primary">Hari</button>
+                                </div>
+                                <!-- Navigation -->
+                                <div class="flex space-x-2">
+                                    <button class="w-10 h-10 bg-background rounded-lg flex items-center justify-center text-text-secondary hover:text-primary hover:bg-surface transition-colors">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                                        </svg>
+                                    </button>
+                                    <button class="w-10 h-10 bg-background rounded-lg flex items-center justify-center text-text-secondary hover:text-primary hover:bg-surface transition-colors">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Calendar Grid -->
+                        <div class="grid grid-cols-7 gap-2">
+                            <!-- Day Headers -->
+                            <div class="text-center text-sm font-semibold text-text-muted p-3">Minggu</div>
+                            <div class="text-center text-sm font-semibold text-text-muted p-3">Senin</div>
+                            <div class="text-center text-sm font-semibold text-text-muted p-3">Selasa</div>
+                            <div class="text-center text-sm font-semibold text-text-muted p-3">Rabu</div>
+                            <div class="text-center text-sm font-semibold text-text-muted p-3">Kamis</div>
+                            <div class="text-center text-sm font-semibold text-text-muted p-3">Jumat</div>
+                            <div class="text-center text-sm font-semibold text-text-muted p-3">Sabtu</div>
+                            
+                            <!-- Calendar Days -->
+                            <div class="aspect-square p-2 text-center text-text-disabled">1</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">2</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">3</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">4</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">5</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">6</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">7</div>
+                            
+                            <div class="aspect-square p-2 text-center text-text-disabled">8</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">9</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">10</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">11</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">12</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">13</div>
+                            <div class="aspect-square bg-accent text-white rounded-lg p-2 text-center font-semibold cursor-pointer hover:bg-accent-600 transition-colors relative">
+                                14
+                                <div class="absolute -top-1 -right-1 w-3 h-3 bg-primary rounded-full"></div>
+                            </div>
+                            
+                            <div class="aspect-square bg-success-100 text-success-800 rounded-lg p-2 text-center font-medium cursor-pointer hover:bg-success-200 transition-colors">15</div>
+                            <div class="aspect-square bg-warning-100 text-warning-800 rounded-lg p-2 text-center font-medium cursor-pointer hover:bg-warning-200 transition-colors">16</div>
+                            <div class="aspect-square bg-error-100 text-error-800 rounded-lg p-2 text-center font-medium cursor-not-allowed">17</div>
+                            <div class="aspect-square bg-success-100 text-success-800 rounded-lg p-2 text-center font-medium cursor-pointer hover:bg-success-200 transition-colors">18</div>
+                            <div class="aspect-square bg-success-100 text-success-800 rounded-lg p-2 text-center font-medium cursor-pointer hover:bg-success-200 transition-colors">19</div>
+                            <div class="aspect-square bg-warning-100 text-warning-800 rounded-lg p-2 text-center font-medium cursor-pointer hover:bg-warning-200 transition-colors">20</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">21</div>
+                            
+                            <div class="aspect-square p-2 text-center text-text-disabled">22</div>
+                            <div class="aspect-square bg-success-100 text-success-800 rounded-lg p-2 text-center font-medium cursor-pointer hover:bg-success-200 transition-colors">23</div>
+                            <div class="aspect-square bg-success-100 text-success-800 rounded-lg p-2 text-center font-medium cursor-pointer hover:bg-success-200 transition-colors">24</div>
+                            <div class="aspect-square bg-warning-100 text-warning-800 rounded-lg p-2 text-center font-medium cursor-pointer hover:bg-warning-200 transition-colors">25</div>
+                            <div class="aspect-square bg-warning-100 text-warning-800 rounded-lg p-2 text-center font-medium cursor-pointer hover:bg-warning-200 transition-colors">26</div>
+                            <div class="aspect-square bg-error-100 text-error-800 rounded-lg p-2 text-center font-medium cursor-not-allowed">27</div>
+                            <div class="aspect-square p-2 text-center text-text-disabled">28</div>
+                            
+                            <div class="aspect-square p-2 text-center text-text-disabled">29</div>
+                            <div class="aspect-square bg-success-100 text-success-800 rounded-lg p-2 text-center font-medium cursor-pointer hover:bg-success-200 transition-colors">30</div>
+                        </div>
+
+                        <!-- Capacity Legend -->
+                        <div class="mt-6 p-4 bg-background rounded-lg">
+                            <h4 class="text-sm font-semibold text-primary mb-3">Indikator Kapasitas</h4>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 bg-success-100 rounded mr-3"></div>
+                                    <div>
+                                        <div class="text-sm font-medium text-success-800">Optimal</div>
+                                        <div class="text-xs text-text-muted">Kapasitas tersedia</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 bg-warning-100 rounded mr-3"></div>
+                                    <div>
+                                        <div class="text-sm font-medium text-warning-800">Moderate</div>
+                                        <div class="text-xs text-text-muted">Kapasitas terbatas</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 bg-error-100 rounded mr-3"></div>
+                                    <div>
+                                        <div class="text-sm font-medium text-error-800">Peak</div>
+                                        <div class="text-xs text-text-muted">Kapasitas penuh</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 bg-accent rounded mr-3"></div>
+                                    <div>
+                                        <div class="text-sm font-medium text-white">Terpilih</div>
+                                        <div class="text-xs text-text-muted">Slot yang dipilih</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Panel -->
+                <div class="space-y-6">
+                    <!-- Selected Slot Info -->
+                    <div class="card">
+                        <h3 class="text-lg font-semibold text-primary mb-4">Slot Terpilih</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="text-text-secondary">Tanggal</span>
+                                <span class="font-semibold text-primary">14 September 2025</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-text-secondary">Waktu</span>
+                                <span class="font-semibold text-primary">09:00 - 10:00</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-text-secondary">Status</span>
+                                <span class="status-indicator status-success">Tersedia</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-text-secondary">Estimasi Pickup</span>
+                                <span class="font-semibold text-accent">8 menit</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Time Slots -->
+                    <div class="card">
+                        <h3 class="text-lg font-semibold text-primary mb-4">Slot Waktu Tersedia</h3>
+                        <div class="space-y-2">
+                            <button class="w-full flex items-center justify-between p-3 bg-success-50 border border-success-200 rounded-lg hover:bg-success-100 transition-colors">
+                                <div class="flex items-center">
+                                    <div class="w-3 h-3 bg-success rounded-full mr-3"></div>
+                                    <span class="font-medium text-success-800">08:00 - 09:00</span>
+                                </div>
+                                <span class="text-xs text-success-600">Diskon 5%</span>
+                            </button>
+                            
+                            <button class="w-full flex items-center justify-between p-3 bg-accent-50 border-2 border-accent rounded-lg">
+                                <div class="flex items-center">
+                                    <div class="w-3 h-3 bg-accent rounded-full mr-3"></div>
+                                    <span class="font-medium text-accent-800">09:00 - 10:00</span>
+                                </div>
+                                <span class="text-xs text-accent-600">Terpilih</span>
+                            </button>
+                            
+                            <button class="w-full flex items-center justify-between p-3 bg-warning-50 border border-warning-200 rounded-lg hover:bg-warning-100 transition-colors">
+                                <div class="flex items-center">
+                                    <div class="w-3 h-3 bg-warning rounded-full mr-3"></div>
+                                    <span class="font-medium text-warning-800">10:00 - 11:00</span>
+                                </div>
+                                <span class="text-xs text-warning-600">Moderate</span>
+                            </button>
+                            
+                            <button class="w-full flex items-center justify-between p-3 bg-error-50 border border-error-200 rounded-lg cursor-not-allowed opacity-60">
+                                <div class="flex items-center">
+                                    <div class="w-3 h-3 bg-error rounded-full mr-3"></div>
+                                    <span class="font-medium text-error-800">11:00 - 12:00</span>
+                                </div>
+                                <span class="text-xs text-error-600">Penuh</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="card">
+                        <h3 class="text-lg font-semibold text-primary mb-4">Aksi Cepat</h3>
+                        <div class="space-y-3">
+                            <button class="btn-primary w-full">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                Konfirmasi Booking
+                            </button>
+                            <button class="btn-outline w-full">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                Jadwalkan Ulang
+                            </button>
+                            <button class="w-full text-text-secondary hover:text-primary transition-colors text-sm">
+                                <svg class="w-4 h-4 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                Lihat Alternatif Slot
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">
+                    Fitur Penjadwalan Canggih
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Sistem yang mempertimbangkan multiple variabel untuk optimasi kapasitas dan efisiensi operasional
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Dynamic Pricing -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-accent-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-accent-200 transition-colors">
+                            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">Dynamic Pricing</h3>
+                        <p class="text-text-secondary mb-6">
+                            Insentif harga dinamis untuk slot off-peak dengan diskon hingga 15% untuk optimasi kapasitas
+                        </p>
+                        
+                        <!-- Pricing Example -->
+                        <div class="bg-background rounded-lg p-4 space-y-2">
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-text-secondary">08:00 - 09:00</span>
+                                <span class="text-sm font-semibold text-success">-10%</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-text-secondary">09:00 - 10:00</span>
+                                <span class="text-sm font-semibold text-primary">Normal</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-text-secondary">10:00 - 11:00</span>
+                                <span class="text-sm font-semibold text-warning">+5%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conflict Resolution -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-secondary-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-secondary-200 transition-colors">
+                            <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">Resolusi Konflik Otomatis</h3>
+                        <p class="text-text-secondary mb-6">
+                            Sistem cerdas yang menyarankan alternatif waktu ketika slot preferensi tidak tersedia
+                        </p>
+                        
+                        <!-- Conflict Resolution Example -->
+                        <div class="bg-background rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-sm text-error">Slot Penuh</span>
+                                <span class="text-xs bg-error-100 text-error-800 px-2 py-1 rounded">10:00</span>
+                            </div>
+                            <div class="border-t border-border pt-2">
+                                <div class="text-xs text-text-muted mb-2">Alternatif yang disarankan:</div>
+                                <div class="space-y-1">
+                                    <div class="flex justify-between text-xs">
+                                        <span class="text-success">09:00 - 10:00</span>
+                                        <span class="text-success">Tersedia</span>
+                                    </div>
+                                    <div class="flex justify-between text-xs">
+                                        <span class="text-success">11:00 - 12:00</span>
+                                        <span class="text-success">Tersedia</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Priority Booking -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-warning-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-warning-200 transition-colors">
+                            <svg class="w-8 h-8 text-warning" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">Priority Booking</h3>
+                        <p class="text-text-secondary mb-6">
+                            Akses khusus ke kapasitas reserved untuk order urgent dengan sistem prioritas berlapis
+                        </p>
+                        
+                        <!-- Priority Levels -->
+                        <div class="bg-background rounded-lg p-4 space-y-2">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 bg-error rounded-full mr-2"></div>
+                                    <span class="text-sm text-text-secondary">Emergency</span>
+                                </div>
+                                <span class="text-xs bg-error-100 text-error-800 px-2 py-1 rounded">Level 1</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 bg-warning rounded-full mr-2"></div>
+                                    <span class="text-sm text-text-secondary">Urgent</span>
+                                </div>
+                                <span class="text-xs bg-warning-100 text-warning-800 px-2 py-1 rounded">Level 2</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 bg-success rounded-full mr-2"></div>
+                                    <span class="text-sm text-text-secondary">Standard</span>
+                                </div>
+                                <span class="text-xs bg-success-100 text-success-800 px-2 py-1 rounded">Level 3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Real-time Updates -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-success-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-success-200 transition-colors">
+                            <svg class="w-8 h-8 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">Real-time Updates</h3>
+                        <p class="text-text-secondary mb-6">
+                            Notifikasi instan untuk perubahan jadwal, delay cuaca, atau penyesuaian kapasitas
+                        </p>
+                        
+                        <!-- Update Examples -->
+                        <div class="bg-background rounded-lg p-4 space-y-3">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-success rounded-full mt-2"></div>
+                                <div class="text-left">
+                                    <div class="text-xs font-medium text-success">Slot Tersedia</div>
+                                    <div class="text-xs text-text-muted">09:00 slot terbuka</div>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-warning rounded-full mt-2"></div>
+                                <div class="text-left">
+                                    <div class="text-xs font-medium text-warning">Delay Cuaca</div>
+                                    <div class="text-xs text-text-muted">+15 menit estimasi</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GPS Integration -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-primary-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-200 transition-colors">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">GPS Tracking</h3>
+                        <p class="text-text-secondary mb-6">
+                            Prediksi akurat waktu kedatangan dengan integrasi GPS dan analisis pola traffic
+                        </p>
+                        
+                        <!-- GPS Status -->
+                        <div class="bg-background rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-sm text-text-secondary">Status Perjalanan</span>
+                                <span class="status-indicator status-success">On Route</span>
+                            </div>
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-xs">
+                                    <span class="text-text-muted">ETA</span>
+                                    <span class="font-semibold text-primary">09:05</span>
+                                </div>
+                                <div class="flex justify-between text-xs">
+                                    <span class="text-text-muted">Jarak</span>
+                                    <span class="font-semibold text-primary">2.3 km</span>
+                                </div>
+                                <div class="flex justify-between text-xs">
+                                    <span class="text-text-muted">Traffic</span>
+                                    <span class="font-semibold text-success">Lancar</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile Integration -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-accent-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-accent-200 transition-colors">
+                            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">Mobile Optimized</h3>
+                        <p class="text-text-secondary mb-6">
+                            Interface mobile yang disederhanakan dengan one-tap confirmation dan integrasi kalender
+                        </p>
+                        
+                        <!-- Mobile Features -->
+                        <div class="bg-background rounded-lg p-4 space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-text-secondary">One-tap Booking</span>
+                                <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-text-secondary">Calendar Sync</span>
+                                <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-text-secondary">Push Notifications</span>
+                                <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Dashboard Preview -->
+    <section class="py-20 bg-gradient-to-br from-primary-50 to-secondary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">
+                    Admin Command Center
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Oversight komprehensif dengan drag-and-drop rescheduling, manajemen staff, dan tools optimasi kapasitas
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Capacity Overview -->
+                <div class="card">
+                    <h3 class="text-lg font-semibold text-primary mb-4">Capacity Overview</h3>
+                    <div class="space-y-4">
+                        <!-- Today's Capacity -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-sm text-text-secondary">Hari Ini</span>
+                                <span class="text-sm font-semibold text-primary">85%</span>
+                            </div>
+                            <div class="w-full bg-border rounded-full h-2">
+                                <div class="bg-warning h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tomorrow's Capacity -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-sm text-text-secondary">Besok</span>
+                                <span class="text-sm font-semibold text-primary">65%</span>
+                            </div>
+                            <div class="w-full bg-border rounded-full h-2">
+                                <div class="bg-success h-2 rounded-full" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- This Week -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-sm text-text-secondary">Minggu Ini</span>
+                                <span class="text-sm font-semibold text-primary">72%</span>
+                            </div>
+                            <div class="w-full bg-border rounded-full h-2">
+                                <div class="bg-secondary h-2 rounded-full" style="width: 72%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Stats -->
+                    <div class="mt-6 pt-4 border-t border-border">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-primary">24</div>
+                                <div class="text-xs text-text-muted">Bookings Today</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-accent">3</div>
+                                <div class="text-xs text-text-muted">Pending Approval</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Staff Assignment -->
+                <div class="card">
+                    <h3 class="text-lg font-semibold text-primary mb-4">Staff Assignment</h3>
+                    <div class="space-y-3">
+                        <!-- Staff Member 1 -->
+                        <div class="flex items-center justify-between p-3 bg-background rounded-lg">
+                            <div class="flex items-center">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=150&h=150&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Ahmad Wijaya" class="w-8 h-8 rounded-full mr-3 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=2'; this.onerror=null;" />
+                                <div>
+                                    <div class="text-sm font-medium text-primary">Ahmad Wijaya</div>
+                                    <div class="text-xs text-text-muted">Shift: 08:00-16:00</div>
+                                </div>
+                            </div>
+                            <span class="status-indicator status-success">Active</span>
+                        </div>
+                        
+                        <!-- Staff Member 2 -->
+                        <div class="flex items-center justify-between p-3 bg-background rounded-lg">
+                            <div class="flex items-center">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&h=150&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Budi Santoso" class="w-8 h-8 rounded-full mr-3 object-cover" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2016/11/18/19/07/happy-1836445_1280.jpg'; this.onerror=null;" />
+                                <div>
+                                    <div class="text-sm font-medium text-primary">Budi Santoso</div>
+                                    <div class="text-xs text-text-muted">Shift: 10:00-18:00</div>
+                                </div>
+                            </div>
+                            <span class="status-indicator status-warning">Break</span>
+                        </div>
+                        
+                        <!-- Staff Member 3 -->
+                        <div class="flex items-center justify-between p-3 bg-background rounded-lg">
+                            <div class="flex items-center">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&h=150&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Candra Dewi" class="w-8 h-8 rounded-full mr-3 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=2'; this.onerror=null;" />
+                                <div>
+                                    <div class="text-sm font-medium text-primary">Candra Dewi</div>
+                                    <div class="text-xs text-text-muted">Shift: 14:00-22:00</div>
+                                </div>
+                            </div>
+                            <span class="status-indicator status-success">Active</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full mt-4 text-sm text-secondary hover:text-secondary-600 transition-colors">
+                        <svg class="w-4 h-4 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+                        </svg>
+                        Assign Staff to Slot
+                    </button>
+                </div>
+
+                <!-- Recent Activities -->
+                <div class="card">
+                    <h3 class="text-lg font-semibold text-primary mb-4">Recent Activities</h3>
+                    <div class="space-y-3">
+                        <!-- Activity 1 -->
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-success rounded-full mt-2"></div>
+                            <div>
+                                <div class="text-sm font-medium text-primary">Booking Confirmed</div>
+                                <div class="text-xs text-text-muted">PT Mitra Distribusi - 09:00 slot</div>
+                                <div class="text-xs text-text-disabled">2 menit yang lalu</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Activity 2 -->
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-warning rounded-full mt-2"></div>
+                            <div>
+                                <div class="text-sm font-medium text-primary">Slot Rescheduled</div>
+                                <div class="text-xs text-text-muted">CV Jaya Makmur - 10:00 → 11:00</div>
+                                <div class="text-xs text-text-disabled">5 menit yang lalu</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Activity 3 -->
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-accent rounded-full mt-2"></div>
+                            <div>
+                                <div class="text-sm font-medium text-primary">Priority Booking</div>
+                                <div class="text-xs text-text-muted">Emergency order - Reserved slot</div>
+                                <div class="text-xs text-text-disabled">8 menit yang lalu</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Activity 4 -->
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-secondary rounded-full mt-2"></div>
+                            <div>
+                                <div class="text-sm font-medium text-primary">Capacity Adjusted</div>
+                                <div class="text-xs text-text-muted">15:00 slot - Increased to 6 vehicles</div>
+                                <div class="text-xs text-text-disabled">12 menit yang lalu</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full mt-4 text-sm text-secondary hover:text-secondary-600 transition-colors">
+                        View All Activities
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-secondary to-primary">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">
+                Optimalkan Operasi dengan Smart Scheduling
+            </h2>
+            <p class="text-xl text-secondary-100 mb-8 max-w-2xl mx-auto">
+                Transformasi proses pickup chaotic menjadi orchestrated efficiency dengan sistem penjadwalan 
+                cerdas yang mempertimbangkan semua variabel operasional.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="btn-primary bg-accent hover:bg-accent-600 text-lg px-8 py-4">
+                    <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                    </svg>
+                    Mulai Penjadwalan
+                </button>
+                <button class="btn-outline border-white text-white hover:bg-white hover:text-primary text-lg px-8 py-4">
+                    <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                    </svg>
+                    Tonton Demo
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="h-10 w-auto mr-3" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="0" y="15" width="40" height="30" rx="4" fill="#FF6B35"/>
+                            <rect x="8" y="23" width="24" height="14" rx="2" fill="#FFFFFF"/>
+                            <text x="50" y="25" font-family="Inter" font-weight="700" font-size="18" fill="#FFFFFF">PertaminaLub</text>
+                            <text x="50" y="42" font-family="Inter" font-weight="500" font-size="12" fill="#FF6B35">BPN</text>
+                        </svg>
+                    </div>
+                    <p class="text-primary-200 mb-6 max-w-md">
+                        Sistem penjadwalan cerdas yang mengubah proses pickup chaotic menjadi orchestrated efficiency 
+                        dengan manajemen kapasitas otomatis dan resolusi konflik real-time.
+                    </p>
+                    
+                    <!-- Compliance Badges -->
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-primary-800 px-3 py-2 rounded-lg text-xs">
+                            <div class="font-semibold">ISO 9001:2015</div>
+                            <div class="text-primary-300">Quality Management</div>
+                        </div>
+                        <div class="bg-primary-800 px-3 py-2 rounded-lg text-xs">
+                            <div class="font-semibold">Real-time System</div>
+                            <div class="text-primary-300">99.7% Uptime</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Platform</h3>
+                    <ul class="space-y-2">
+                        <li><a href="homepage_industrial_distribution_platform.html" class="text-primary-200 hover:text-white transition-colors">Beranda</a></li>
+                        <li><a href="platform_overview_multi_portal_ecosystem.html" class="text-primary-200 hover:text-white transition-colors">Overview</a></li>
+                        <li><a href="products_solutions_lubricant_catalog.html" class="text-primary-200 hover:text-white transition-colors">Katalog Produk</a></li>
+                        <li><a href="order_tracking_management.html" class="text-primary-200 hover:text-white transition-colors">Order Tracking</a></li>
+                        <li><a href="qr_code_mobile_operations.html" class="text-primary-200 hover:text-white transition-colors">Mobile Operations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-primary-200">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            +62 21 1234 5678
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            scheduling@pertaminalubricantbpn1.com
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-4 h-4 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            Jl. Medan Merdeka Timur No. 1A<br />Jakarta Pusat 10110, Indonesia
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-primary-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <div class="text-primary-300 text-sm">
+                    © 2025 PertaminaLub BPN. All Rights Reserved.
+                </div>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-primary-300 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="text-primary-300 hover:text-white text-sm transition-colors">Terms of Service</a>
+                    <a href="javascript:void(0)" class="text-primary-300 hover:text-white text-sm transition-colors">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Schedule Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button class="btn-primary shadow-custom-lg animate-pulse-slow">
+            <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+            </svg>
+            Jadwalkan Pickup
+        </button>
+    </div>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

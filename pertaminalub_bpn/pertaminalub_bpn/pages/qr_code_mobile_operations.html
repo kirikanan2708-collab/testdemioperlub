@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR Code & Mobile Operations - PertaminaLub BPN | Streamlined Pickup Process</title>
+    <meta name="description" content="Revolusioner proses pickup dengan QR code dan mobile operations. Transformasi dari 45 menit menjadi 8 menit dengan verifikasi digital dan dokumentasi otomatis." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fpertaminal5940back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="bg-white shadow-custom-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="h-10 w-auto" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="0" y="15" width="40" height="30" rx="4" fill="#003366"/>
+                        <rect x="8" y="23" width="24" height="14" rx="2" fill="#FF6B35"/>
+                        <text x="50" y="25" font-family="Inter" font-weight="700" font-size="18" fill="#003366">PertaminaLub</text>
+                        <text x="50" y="42" font-family="Inter" font-weight="500" font-size="12" fill="#0066CC">BPN</text>
+                    </svg>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="homepage_industrial_distribution_platform.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Beranda</a>
+                        <a href="platform_overview_multi_portal_ecosystem.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Platform</a>
+                        <a href="products_solutions_lubricant_catalog.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Produk</a>
+                        <a href="smart_scheduling_system.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Penjadwalan</a>
+                        <a href="order_tracking_management.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Pelacakan</a>
+                        <a href="qr_code_mobile_operations.html" class="text-primary font-semibold px-3 py-2 rounded-md text-sm">Mobile</a>
+                    </div>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <button class="btn-primary">
+                        Mulai Transformasi Digital
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-900 via-primary-800 to-primary-700 overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Mobile warehouse operations" class="w-full h-full object-cover opacity-20" loading="lazy" onerror="this.src='https://images.pexels.com/photos/4481259/pexels-photo-4481259.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+        </div>
+        
+        <!-- Geometric Overlay -->
+        <div class="absolute inset-0">
+            <svg class="absolute top-0 right-0 w-1/2 h-full opacity-10" viewBox="0 0 400 600" fill="none">
+                <path d="M0 0L400 200L400 600L0 400Z" fill="url(#heroGradient)"/>
+                <defs>
+                    <linearGradient id="heroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:0.3"/>
+                        <stop offset="100%" style="stop-color:#0066CC;stop-opacity:0.1"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Hero Content -->
+                <div class="text-white">
+                    <div class="mb-6">
+                        <span class="inline-block bg-accent/20 text-accent-200 text-sm font-semibold px-3 py-1 rounded-full mb-4">
+                            Mobile Operations
+                        </span>
+                        <h1 class="text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                            <span class="text-gradient bg-gradient-to-r from-white to-accent-200 bg-clip-text text-transparent">Scan & Go</span>
+                            <br />
+                            <span class="text-white">Revolution</span>
+                        </h1>
+                    </div>
+                    <p class="text-xl lg:text-2xl text-primary-100 mb-8 leading-relaxed">
+                        Transformasi proses pickup dari 45 menit menjadi 8 menit dengan QR code verification, 
+                        dokumentasi digital, dan mobile interface yang dioptimalkan untuk lingkungan industri.
+                    </p>
+                    
+                    <!-- Key Benefits -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <span class="text-primary-100">8 Menit Pickup</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <span class="text-primary-100">Offline Capable</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <span class="text-primary-100">Digital Verification</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <span class="text-primary-100">Auto Documentation</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="btn-primary text-lg px-8 py-4">
+                            <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                            Download Mobile App
+                        </button>
+                        <button class="btn-outline border-white text-white hover:bg-white hover:text-primary text-lg px-8 py-4">
+                            <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Live Demo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mobile Interface Preview -->
+                <div class="relative">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+                        <!-- Mobile Device Frame -->
+                        <div class="bg-white rounded-3xl p-4 shadow-custom-lg max-w-sm mx-auto">
+                            <div class="bg-primary rounded-2xl p-6 text-white text-center">
+                                <div class="mb-4">
+                                    <div class="text-sm text-primary-200 mb-2">Order Ready for Pickup</div>
+                                    <div class="text-2xl font-bold">#PL-2025-0847</div>
+                                </div>
+                                
+                                <!-- QR Code -->
+                                <div class="bg-white rounded-lg p-4 mb-4">
+                                    <div class="w-32 h-32 mx-auto bg-primary rounded-lg flex items-center justify-center">
+                                        <svg class="w-24 h-24 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M3 3h6v6H3V3zm2 2v2h2V5H5zM3 15h6v6H3v-6zm2 2v2h2v-2H5zM15 3h6v6h-6V3zm2 2v2h2V5h-2zM13 7h2v2h-2V7zM7 13h2v2H7v-2zM13 11h2v2h-2v-2zM9 15h2v2H9v-2zM11 13h2v2h-2v-2zM15 15h2v2h-2v-2zM13 17h2v2h-2v-2zM17 13h2v2h-2v-2zM19 15h2v2h-2v-2zM17 17h2v2h-2v-2zM19 19h2v2h-2v-2z"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                
+                                <!-- Action Button -->
+                                <button class="w-full bg-accent text-white py-3 rounded-lg font-semibold">
+                                    Scan at Warehouse
+                                </button>
+                                
+                                <!-- Status Indicators -->
+                                <div class="flex justify-between mt-4 text-xs">
+                                    <div class="text-center">
+                                        <div class="w-2 h-2 bg-success rounded-full mx-auto mb-1"></div>
+                                        <div>Verified</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="w-2 h-2 bg-success rounded-full mx-auto mb-1"></div>
+                                        <div>Ready</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="w-2 h-2 bg-warning rounded-full mx-auto mb-1"></div>
+                                        <div>Pickup</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Flow Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">
+                    Proses Pickup Revolusioner
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Dari konfirmasi order hingga dokumentasi selesai dalam 8 menit dengan teknologi QR code dan mobile optimization
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Step 1: QR Generation -->
+                <div class="text-center">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 bg-secondary-100 rounded-2xl flex items-center justify-center mx-auto">
+                            <svg class="w-10 h-10 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-secondary text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">QR Code Generation</h3>
+                    <p class="text-text-secondary mb-4">
+                        Sistem otomatis generate QR code unik dengan enkripsi detail order, otorisasi pickup, dan verifikasi keamanan
+                    </p>
+                    <div class="bg-white rounded-lg p-4 border">
+                        <div class="text-sm text-text-muted mb-2">Generated QR Contains:</div>
+                        <ul class="text-xs text-left space-y-1">
+                            <li>• Order ID & Details</li>
+                            <li>• Security Token</li>
+                            <li>• Pickup Authorization</li>
+                            <li>• Timestamp & Expiry</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 2: Mobile Arrival -->
+                <div class="text-center">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 bg-accent-100 rounded-2xl flex items-center justify-center mx-auto">
+                            <svg class="w-10 h-10 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-accent text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Arrival & Scan</h3>
+                    <p class="text-text-secondary mb-4">
+                        Distributor tiba di warehouse, scan QR code di entrance untuk notifikasi otomatis ke staff dan trigger final preparation
+                    </p>
+                    <div class="bg-white rounded-lg p-4 border">
+                        <div class="text-sm text-text-muted mb-2">Auto Notifications:</div>
+                        <ul class="text-xs text-left space-y-1">
+                            <li>• Warehouse Staff Alert</li>
+                            <li>• GPS Location Log</li>
+                            <li>• Preparation Trigger</li>
+                            <li>• ETA Calculation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 3: Digital Verification -->
+                <div class="text-center">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 bg-success-100 rounded-2xl flex items-center justify-center mx-auto">
+                            <svg class="w-10 h-10 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-success text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Digital Verification</h3>
+                    <p class="text-text-secondary mb-4">
+                        Staff warehouse scan barcode produk, konfirmasi quantity, capture foto loading, dan collect digital signature
+                    </p>
+                    <div class="bg-white rounded-lg p-4 border">
+                        <div class="text-sm text-text-muted mb-2">Verification Steps:</div>
+                        <ul class="text-xs text-left space-y-1">
+                            <li>• Product Barcode Scan</li>
+                            <li>• Quantity Confirmation</li>
+                            <li>• Photo Documentation</li>
+                            <li>• Digital Signature</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 4: Auto Documentation -->
+                <div class="text-center">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 bg-primary-100 rounded-2xl flex items-center justify-center mx-auto">
+                            <svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Auto Documentation</h3>
+                    <p class="text-text-secondary mb-4">
+                        Generate invoice otomatis, complete audit trail dengan timestamp, GPS coordinates, dan staff identification
+                    </p>
+                    <div class="bg-white rounded-lg p-4 border">
+                        <div class="text-sm text-text-muted mb-2">Generated Documents:</div>
+                        <ul class="text-xs text-left space-y-1">
+                            <li>• Digital Invoice</li>
+                            <li>• Pickup Receipt</li>
+                            <li>• Audit Trail Report</li>
+                            <li>• Compliance Documentation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Interface Features -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Mobile Features Content -->
+                <div>
+                    <div class="mb-6">
+                        <span class="inline-block bg-accent-100 text-accent-800 text-sm font-semibold px-3 py-1 rounded-full mb-4">
+                            Mobile Optimization
+                        </span>
+                        <h2 class="text-4xl font-bold text-primary mb-4">
+                            Designed for Industrial Environments
+                        </h2>
+                        <p class="text-xl text-text-secondary">
+                            Interface mobile yang dioptimalkan untuk operasi satu tangan dengan touch targets besar 
+                            dan display kontras tinggi yang readable di bawah sinar matahari terang.
+                        </p>
+                    </div>
+
+                    <!-- Feature List -->
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary mb-2">One-Handed Operation</h3>
+                                <p class="text-text-secondary">Touch targets minimum 44px dengan layout yang accessible untuk operasi satu tangan di lingkungan warehouse yang sibuk.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary mb-2">High-Contrast Display</h3>
+                                <p class="text-text-secondary">Display dengan kontras tinggi dan adaptive brightness yang tetap readable di bawah sinar matahari terang atau kondisi pencahayaan rendah.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-success-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary mb-2">Offline Functionality</h3>
+                                <p class="text-text-secondary">Core functions tetap berjalan tanpa koneksi internet dengan automatic synchronization ketika connection kembali tersedia.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-primary mb-2">Voice Commands</h3>
+                                <p class="text-text-secondary">Voice command integration untuk hands-free operation ketika staff sedang handling produk atau dalam situasi yang membutuhkan kedua tangan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile Interface Screenshots -->
+                <div class="relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Scanner Interface -->
+                        <div class="bg-primary rounded-2xl p-4 text-white">
+                            <div class="text-center mb-4">
+                                <div class="text-sm text-primary-200 mb-2">QR Scanner</div>
+                                <div class="w-full h-32 bg-white/20 rounded-lg flex items-center justify-center mb-4">
+                                    <div class="w-16 h-16 border-2 border-accent rounded-lg"></div>
+                                </div>
+                                <button class="w-full bg-accent text-white py-2 rounded-lg text-sm font-semibold">
+                                    Scan QR Code
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Verification Interface -->
+                        <div class="bg-white border-2 border-border rounded-2xl p-4">
+                            <div class="text-center">
+                                <div class="text-sm text-text-muted mb-2">Verification</div>
+                                <div class="space-y-2 mb-4">
+                                    <div class="flex items-center justify-between text-xs">
+                                        <span>Product Scan</span>
+                                        <span class="text-success">✓</span>
+                                    </div>
+                                    <div class="flex items-center justify-between text-xs">
+                                        <span>Quantity Check</span>
+                                        <span class="text-success">✓</span>
+                                    </div>
+                                    <div class="flex items-center justify-between text-xs">
+                                        <span>Photo Capture</span>
+                                        <span class="text-warning">⏳</span>
+                                    </div>
+                                    <div class="flex items-center justify-between text-xs">
+                                        <span>Digital Signature</span>
+                                        <span class="text-text-disabled">○</span>
+                                    </div>
+                                </div>
+                                <button class="w-full bg-secondary text-white py-2 rounded-lg text-sm font-semibold">
+                                    Capture Photo
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Status Dashboard -->
+                        <div class="bg-surface rounded-2xl p-4 col-span-2">
+                            <div class="text-center">
+                                <div class="text-sm text-text-muted mb-3">Today's Operations</div>
+                                <div class="grid grid-cols-3 gap-4">
+                                    <div class="text-center">
+                                        <div class="text-2xl font-bold text-success">12</div>
+                                        <div class="text-xs text-text-muted">Completed</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="text-2xl font-bold text-warning">3</div>
+                                        <div class="text-xs text-text-muted">In Progress</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="text-2xl font-bold text-secondary">8</div>
+                                        <div class="text-xs text-text-muted">Pending</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specifications -->
+    <section class="py-20 bg-gradient-to-br from-primary-50 to-secondary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">
+                    Spesifikasi Teknis & Keamanan
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Built dengan standar enterprise-grade security dan compliance untuk memenuhi regulasi industri
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- QR Code Security -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-primary-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-primary-200 transition-colors">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-3">QR Code Security</h3>
+                        <ul class="text-sm text-text-secondary space-y-2 text-left">
+                            <li>• AES-256 Encryption</li>
+                            <li>• Time-based Expiry</li>
+                            <li>• Single-use Tokens</li>
+                            <li>• Tamper Detection</li>
+                            <li>• Digital Signatures</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Audit Trail -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-success-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-success-200 transition-colors">
+                            <svg class="w-8 h-8 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-3">Complete Audit Trail</h3>
+                        <ul class="text-sm text-text-secondary space-y-2 text-left">
+                            <li>• Timestamp Logging</li>
+                            <li>• GPS Coordinates</li>
+                            <li>• Staff Identification</li>
+                            <li>• Action History</li>
+                            <li>• Regulatory Compliance</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Mobile Compatibility -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-accent-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-accent-200 transition-colors">
+                            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-3">Device Compatibility</h3>
+                        <ul class="text-sm text-text-secondary space-y-2 text-left">
+                            <li>• iOS 12+ / Android 8+</li>
+                            <li>• Progressive Web App</li>
+                            <li>• Offline Capability</li>
+                            <li>• Camera Integration</li>
+                            <li>• Push Notifications</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Performance Metrics -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-secondary-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary-200 transition-colors">
+                            <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-3">Performance</h3>
+                        <ul class="text-sm text-text-secondary space-y-2 text-left">
+                            <li>• <2s QR Scan Time</li>
+                            <li>• 99.9% Uptime SLA</li>
+                            <li>• Real-time Sync</li>
+                            <li>• Auto-retry Logic</li>
+                            <li>• Error Recovery</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Integration Capabilities -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-warning-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-warning-200 transition-colors">
+                            <svg class="w-8 h-8 text-warning" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-3">System Integration</h3>
+                        <ul class="text-sm text-text-secondary space-y-2 text-left">
+                            <li>• ERP System APIs</li>
+                            <li>• Vehicle Management</li>
+                            <li>• Inventory Systems</li>
+                            <li>• Accounting Software</li>
+                            <li>• Third-party Logistics</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Emergency Features -->
+                <div class="card group hover:shadow-custom-lg transition-all duration-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-error-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-error-200 transition-colors">
+                            <svg class="w-8 h-8 text-error" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.34 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-3">Emergency Support</h3>
+                        <ul class="text-sm text-text-secondary space-y-2 text-left">
+                            <li>• 24/7 Support Hotline</li>
+                            <li>• Emergency Contacts</li>
+                            <li>• Incident Reporting</li>
+                            <li>• Backup Procedures</li>
+                            <li>• Manual Override</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Metrics -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">
+                    Hasil Transformasi Digital
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Peningkatan efisiensi operasional yang terukur sejak implementasi QR code mobile operations
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Time Reduction -->
+                <div class="text-center">
+                    <div class="dashboard-metric border-l-success">
+                        <div class="text-4xl font-bold text-success mb-2">82%</div>
+                        <div class="text-sm text-text-secondary">Pengurangan Waktu Pickup</div>
+                        <div class="text-xs text-text-muted mt-1">Dari 45 menit ke 8 menit</div>
+                    </div>
+                </div>
+
+                <!-- Error Reduction -->
+                <div class="text-center">
+                    <div class="dashboard-metric border-l-primary">
+                        <div class="text-4xl font-bold text-primary mb-2">95%</div>
+                        <div class="text-sm text-text-secondary">Pengurangan Error Manual</div>
+                        <div class="text-xs text-text-muted mt-1">Digital verification accuracy</div>
+                    </div>
+                </div>
+
+                <!-- Staff Productivity -->
+                <div class="text-center">
+                    <div class="dashboard-metric border-l-accent">
+                        <div class="text-4xl font-bold text-accent mb-2">60%</div>
+                        <div class="text-sm text-text-secondary">Peningkatan Produktivitas</div>
+                        <div class="text-xs text-text-muted mt-1">Staff warehouse efficiency</div>
+                    </div>
+                </div>
+
+                <!-- Customer Satisfaction -->
+                <div class="text-center">
+                    <div class="dashboard-metric border-l-secondary">
+                        <div class="text-4xl font-bold text-secondary mb-2">98%</div>
+                        <div class="text-sm text-text-secondary">Kepuasan Distributor</div>
+                        <div class="text-xs text-text-muted mt-1">User satisfaction rating</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comparison Chart -->
+            <div class="bg-surface rounded-2xl p-8">
+                <h3 class="text-2xl font-bold text-primary mb-6 text-center">Perbandingan Proses: Sebelum vs Sesudah</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Before -->
+                    <div>
+                        <h4 class="text-lg font-semibold text-error mb-4">Proses Manual (Sebelum)</h4>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-3 bg-error-50 rounded-lg">
+                                <span class="text-sm">Verifikasi Manual</span>
+                                <span class="text-error font-semibold">15 menit</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-error-50 rounded-lg">
+                                <span class="text-sm">Dokumentasi Paper</span>
+                                <span class="text-error font-semibold">12 menit</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-error-50 rounded-lg">
+                                <span class="text-sm">Konfirmasi & Approval</span>
+                                <span class="text-error font-semibold">10 menit</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-error-50 rounded-lg">
+                                <span class="text-sm">Loading & Handoff</span>
+                                <span class="text-error font-semibold">8 menit</span>
+                            </div>
+                            <div class="border-t pt-3">
+                                <div class="flex items-center justify-between font-bold">
+                                    <span>Total Waktu</span>
+                                    <span class="text-error">45 menit</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- After -->
+                    <div>
+                        <h4 class="text-lg font-semibold text-success mb-4">QR Code Digital (Sesudah)</h4>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-3 bg-success-50 rounded-lg">
+                                <span class="text-sm">QR Scan & Verification</span>
+                                <span class="text-success font-semibold">2 menit</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-success-50 rounded-lg">
+                                <span class="text-sm">Digital Documentation</span>
+                                <span class="text-success font-semibold">2 menit</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-success-50 rounded-lg">
+                                <span class="text-sm">Auto Approval</span>
+                                <span class="text-success font-semibold">1 menit</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-success-50 rounded-lg">
+                                <span class="text-sm">Loading & Handoff</span>
+                                <span class="text-success font-semibold">3 menit</span>
+                            </div>
+                            <div class="border-t pt-3">
+                                <div class="flex items-center justify-between font-bold">
+                                    <span>Total Waktu</span>
+                                    <span class="text-success">8 menit</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-secondary">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">
+                Siap Mengoptimalkan Operasi Mobile Anda?
+            </h2>
+            <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+                Transformasi proses pickup Anda dengan QR code technology dan mobile interface yang 
+                didesain khusus untuk lingkungan industri Indonesia.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="btn-primary bg-accent hover:bg-accent-600 text-lg px-8 py-4">
+                    <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                    </svg>
+                    Download Mobile App
+                </button>
+                <button class="btn-outline border-white text-white hover:bg-white hover:text-primary text-lg px-8 py-4">
+                    <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                    </svg>
+                    Tonton Demo Video
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="h-10 w-auto mr-3" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="0" y="15" width="40" height="30" rx="4" fill="#FF6B35"/>
+                            <rect x="8" y="23" width="24" height="14" rx="2" fill="#FFFFFF"/>
+                            <text x="50" y="25" font-family="Inter" font-weight="700" font-size="18" fill="#FFFFFF">PertaminaLub</text>
+                            <text x="50" y="42" font-family="Inter" font-weight="500" font-size="12" fill="#FF6B35">BPN</text>
+                        </svg>
+                    </div>
+                    <p class="text-primary-200 mb-6 max-w-md">
+                        Platform distribusi pelumas B2B terdepan di Indonesia dengan teknologi penjadwalan cerdas 
+                        dan operasi seamless untuk transformasi digital industri.
+                    </p>
+                    
+                    <!-- Compliance Badges -->
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-primary-800 px-3 py-2 rounded-lg text-xs">
+                            <div class="font-semibold">ISO 9001:2015</div>
+                            <div class="text-primary-300">Quality Management</div>
+                        </div>
+                        <div class="bg-primary-800 px-3 py-2 rounded-lg text-xs">
+                            <div class="font-semibold">SNI Certified</div>
+                            <div class="text-primary-300">Indonesian Standard</div>
+                        </div>
+                        <div class="bg-primary-800 px-3 py-2 rounded-lg text-xs">
+                            <div class="font-semibold">GDPR Compliant</div>
+                            <div class="text-primary-300">Data Protection</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Platform</h3>
+                    <ul class="space-y-2">
+                        <li><a href="platform_overview_multi_portal_ecosystem.html" class="text-primary-200 hover:text-white transition-colors">Overview</a></li>
+                        <li><a href="products_solutions_lubricant_catalog.html" class="text-primary-200 hover:text-white transition-colors">Katalog Produk</a></li>
+                        <li><a href="smart_scheduling_system.html" class="text-primary-200 hover:text-white transition-colors">Smart Scheduling</a></li>
+                        <li><a href="order_tracking_management.html" class="text-primary-200 hover:text-white transition-colors">Order Tracking</a></li>
+                        <li><a href="qr_code_mobile_operations.html" class="text-primary-200 hover:text-white transition-colors">Mobile Operations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-primary-200">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            +62 21 1234 5678
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            info@pertaminalubricantbpn1.com
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-4 h-4 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            Jl. Medan Merdeka Timur No. 1A<br />Jakarta Pusat 10110, Indonesia
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-primary-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <div class="text-primary-300 text-sm">
+                    © 2025 PertaminaLub BPN. All Rights Reserved.
+                </div>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-primary-300 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="text-primary-300 hover:text-white text-sm transition-colors">Terms of Service</a>
+                    <a href="javascript:void(0)" class="text-primary-300 hover:text-white text-sm transition-colors">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile App Download -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button class="btn-primary shadow-custom-lg animate-pulse-slow">
+            <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+            </svg>
+            Download App
+        </button>
+    </div>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
